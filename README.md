@@ -1,2 +1,2 @@
 # press
-AN Psixoloji Mərkəz - Preyskursant Pro
+SECURITY GROUP - Preyskursant Pro
